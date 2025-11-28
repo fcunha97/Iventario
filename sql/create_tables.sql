@@ -1,0 +1,12 @@
+CREATE DATABASE InventoryDb;
+GO
+USE InventoryDb;
+GO
+CREATE TABLE Products (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(150) NOT NULL,
+    Description NVARCHAR(500) NULL,
+    Quantity INT NOT NULL,
+    Price DECIMAL(18,2) NOT NULL
+);
+GO
